@@ -1,0 +1,6 @@
+{
+  "name": "Paddy & Rice Milling Platform",
+  "description": "Interactive prototype for tracking paddy procurement, milling, operational costs, sales, and profitability.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
